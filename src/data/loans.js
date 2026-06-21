@@ -25,23 +25,23 @@ export const closedLoans = [
   {
     paidOn: "Jun 21, 2026",
     totalPaid: "35000.00",
-    loanAmount: "20,000.00",
+    loanAmount: "24,000.00",
     loanType: "Personal Loan",
     disbursedOn: "Oct 01, 2025"
   },
 
   {
-    paidOn: "Jun 10, 2025",
+    paidOn: "Jun 10, 2026",
     totalPaid: "10000.00",
-    loanAmount: "7,000.65",
+    loanAmount: "7,500.65",
     loanType: "Quick Pay",
     disbursedOn: "May 25, 2025"
   },
 
   {
-    paidOn: "May 24, 2025",
+    paidOn: "May 24, 2026",
     totalPaid: "10000.00",
-    loanAmount: "8,000.00",
+    loanAmount: "7,500.00",
     loanType: "One Payment",
     disbursedOn: "May 10, 2025"
   },
