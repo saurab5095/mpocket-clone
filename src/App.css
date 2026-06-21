@@ -1,0 +1,322 @@
+body{
+margin:0;
+background:#e5e5e5;
+font-family:'Segoe UI', Arial, sans-serif;
+}
+
+.app{
+  max-width:390px;
+  margin:auto;
+  min-height:100vh;
+  background:#f8f9fb;
+  position:relative;
+  padding-bottom:80px;
+}
+
+/* =========================
+HEADER
+========================= */
+
+.header{
+background:linear-gradient(
+135deg,
+#0d6efd 0%,
+#0056e0 100%
+);
+color:white;
+padding:30px 20px 70px;
+position:relative;
+overflow:hidden;
+}
+
+.header h2{
+margin:0;
+font-size:24px;
+font-weight:600;
+}
+
+.header::before{
+content:"";
+position:absolute;
+width:260px;
+height:260px;
+border:2px solid rgba(255,255,255,.15);
+border-radius:50%;
+top:-140px;
+left:-80px;
+}
+
+.header::after{
+content:"";
+position:absolute;
+width:200px;
+height:200px;
+border:2px solid rgba(255,255,255,.10);
+border-radius:50%;
+top:-90px;
+left:-20px;
+}
+
+/* =========================
+TABS
+========================= */
+
+.tabs{
+display:flex;
+gap:8px;
+padding:0 12px;
+margin-top:-28px;
+position:relative;
+z-index:10;
+}
+
+.tabs button{
+flex:1;
+height:42px;
+border:1px solid #e5e5e5;
+border-radius:8px;
+background:#f5f5f5;
+cursor:pointer;
+font-size:14px;
+}
+
+.active-tab{
+background:white !important;
+font-weight:600;
+}
+
+/* =========================
+FILTER BAR
+========================= */
+
+.filter-bar{
+margin:12px;
+padding:14px;
+background:white;
+border-radius:10px;
+border:1px solid #ececec;
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-size:14px;
+}
+
+/* =========================
+BLUE INFO BANNER
+========================= */
+
+.info-banner{
+background:#0d6efd;
+color:white;
+margin:12px;
+padding:16px;
+border-radius:12px;
+}
+
+.info-banner h4{
+margin:0 0 6px;
+font-size:18px;
+}
+
+.info-banner p{
+margin:0 0 10px;
+font-size:13px;
+}
+
+.info-banner button{
+border:none;
+background:white;
+color:#0d6efd;
+padding:8px 14px;
+border-radius:6px;
+font-weight:600;
+cursor:pointer;
+}
+
+/* =========================
+ACTIVE LOAN CARD
+========================= */
+
+.loan-card{
+margin:12px;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.overdue{
+background:#ffeaea;
+color:#ff3b30;
+text-align:center;
+padding:12px;
+font-weight:600;
+}
+
+.card-content{
+padding:16px;
+}
+
+.card-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+}
+
+.card-grid small{
+display:block;
+color:#8a8a8a;
+font-size:12px;
+margin-bottom:4px;
+}
+
+.card-grid p{
+margin:0;
+font-weight:500;
+}
+
+.amount-row{
+display:flex;
+gap:6px;
+align-items:center;
+}
+
+.old-amount{
+text-decoration:line-through;
+color:#999;
+font-size:13px;
+}
+
+.new-amount{
+font-weight:700;
+color:#222;
+}
+
+.btn-row{
+display:flex;
+gap:8px;
+padding:0 16px 16px;
+}
+
+.btn-row button{
+flex:1;
+height:42px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.btn-row button:first-child{
+border:1px solid #d9d9d9;
+background:white;
+}
+
+.pay-btn{
+background:#0d6efd;
+color:white;
+border:none;
+}
+
+.waiver{
+background:#eefcf5;
+text-align:center;
+padding:12px;
+color:#2e8b57;
+font-size:14px;
+}
+
+/* =========================
+CLOSED LOAN CARD
+========================= */
+
+.closed-loan-card{
+margin:12px;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.paid-banner{
+background:#eefdfa;
+color:#1f8c6b;
+text-align:center;
+padding:12px;
+font-weight:600;
+}
+
+.paid-icon{
+color:#12b886;
+margin-right:6px;
+font-size:10px;
+}
+
+.closed-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+padding:16px;
+}
+
+.closed-grid small{
+display:block;
+color:#9a9a9a;
+font-size:12px;
+margin-bottom:5px;
+}
+
+.closed-grid p{
+margin:0;
+font-size:15px;
+font-weight:600;
+}
+
+/* =========================
+EMPTY STATE
+========================= */
+
+.empty-state{
+text-align:center;
+padding:60px 20px;
+color:#888;
+}
+
+/* =========================
+BOTTOM NAVIGATION
+========================= */
+
+.bottom-nav{
+  position:fixed;
+  bottom:0;
+  width:390px;
+  max-width:100%;
+  background:white;
+  border-top:1px solid #ececec;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  padding:10px 0 8px;
+  z-index:999;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+.nav-item{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  font-size:12px;
+  color:#9b9b9b;
+}
+
+.nav-item svg{
+  font-size:20px;
+}
+
+.active-nav{
+  color:#0d6efd;
+}
+
+.active-nav svg{
+  font-size:22px;
+}
